@@ -1,0 +1,38 @@
+{
+  "agent_name": "Song Identification Agent",
+  "agent_id": "699319cc3f10687c1b73369d",
+  "description": "Analyzes user's hummed or sung melody input, identifies melodic patterns, rhythm, and musical characteristics. Searches public music knowledge to find matching songs, ranks results by confidence percentage, and returns song details (title, artist, album) with match scores. Returns all results including low-confidence matches.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "matches": [
+      {
+        "song_title": "string",
+        "artist": "string",
+        "album": "string",
+        "genre": "string",
+        "release_year": "string",
+        "confidence_percentage": "number",
+        "match_reason": "string"
+      }
+    ],
+    "analysis_summary": "string",
+    "total_matches": "number"
+  },
+  "example_response": {
+    "matches": [
+      {
+        "song_title": "The title of the matched song",
+        "artist": "The artist or band name",
+        "album": "The album name",
+        "genre": "The genre of the song",
+        "release_year": "The year the song was released",
+        "confidence_percentage": 0,
+        "match_reason": "Brief explanation of why this song was matched"
+      }
+    ],
+    "analysis_summary": "Brief summary of the melody analysis performed",
+    "total_matches": 0
+  }
+}

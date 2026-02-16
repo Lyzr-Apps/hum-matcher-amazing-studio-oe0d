@@ -1,0 +1,22 @@
+{
+  "agent_name": "Song Identification Agent",
+  "agent_id": "699319cc3f10687c1b73369d",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "matches": [
+      {
+        "song_title": "string",
+        "artist": "string",
+        "album": "string",
+        "genre": "string",
+        "release_year": "string",
+        "confidence_percentage": "number",
+        "match_reason": "string"
+      }
+    ],
+    "analysis_summary": "string",
+    "total_matches": "number"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "agents": {
+    "song_identification_agent": {
+      "agent_id": "699319cc3f10687c1b73369d",
+      "name": "Song Identification Agent",
+      "type": "single",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    }
+  },
+  "workflow": "single_agent"
+}
